@@ -14,6 +14,8 @@ public abstract class BuildContext<T, ComponentType extends IComponent<Component
      */
     public final CommandEnvironment environment;
 
+    public boolean handleUpload(java.nio.file.Path file) { return false; }
+
     /**
      * Constructs a new build context.
      * @param environment The environment in which the command is being built.

@@ -1,0 +1,11 @@
+{
+  "mclogs.maicraft.upload": "Upload log",
+  "mclogs.maicraft.confirm": "Upload %s to logs.maicraft.tech? Logs can contain chat and personal data. Anyone with the link can read them.",
+  "mclogs.maicraft.sending": "Uploading log…",
+  "mclogs.maicraft.done": "Log uploaded",
+  "mclogs.maicraft.failed": "Could not upload log",
+  "mclogs.maicraft.copy": "Copy link",
+  "mclogs.maicraft.copied": "Link copied",
+  "mclogs.maicraft.backup": "MAICraft did not confirm the upload",
+  "mclogs.maicraft.warning": "The original copy may already be saved. Send this same log to the third-party service mclo.gs?"
+}

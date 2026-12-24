@@ -6,6 +6,12 @@ import net.neoforged.fml.loading.FMLLoader;
 import java.util.regex.Pattern;
 
 public class NeoForgeClientCommandSourceStackBuildContext extends ClientCommandSourceStackBuildContext {
+    @Override
+    public boolean handleUpload(java.nio.file.Path file) {
+        gs.mclo.client.LogMenu.request(file);
+        return true;
+    }
+
     /**
      * A regex pattern for parsing NeoForge version strings.
      */

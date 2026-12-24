@@ -1,0 +1,11 @@
+{
+  "mclogs.maicraft.upload": "Загрузить лог",
+  "mclogs.maicraft.confirm": "Отправить %s на logs.maicraft.tech? Лог может содержать сообщения чата и личные данные. Его сможет прочитать любой, у кого есть ссылка.",
+  "mclogs.maicraft.sending": "Загрузка лога…",
+  "mclogs.maicraft.done": "Лог загружен",
+  "mclogs.maicraft.failed": "Не удалось загрузить лог",
+  "mclogs.maicraft.copy": "Скопировать ссылку",
+  "mclogs.maicraft.copied": "Ссылка скопирована",
+  "mclogs.maicraft.backup": "MAICraft не подтвердил загрузку",
+  "mclogs.maicraft.warning": "Возможно, первая копия уже сохранена. Отправить этот же лог на сторонний сервис mclo.gs?"
+}

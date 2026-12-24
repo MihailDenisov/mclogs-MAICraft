@@ -84,6 +84,8 @@ public abstract class Command<
             return -1;
         }
 
+        if (buildContext.handleUpload(path)) return 1;
+
         Constants.LOG.info("Sharing {}", source.getRootDirectory().relativize(path));
 
         common.getApiClient().uploadLog(path).thenAccept(response -> {
